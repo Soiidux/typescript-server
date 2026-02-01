@@ -1,1 +1,0 @@
-{"version":3,"file":"drizzle.config.js","sourceRoot":"","sources":["../src/drizzle.config.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,MAAM,aAAa,CAAC;AAE3C,eAAe,YAAY,CAAC;IAC3B,MAAM,EAAE,kBAAkB;IAC1B,GAAG,EAAE,mBAAmB;IACxB,OAAO,EAAE,YAAY;IACrB,aAAa,EAAE;QACd,GAAG,EAAE,2DAA2D;KAChE;CACD,CAAC,CAAC"}
