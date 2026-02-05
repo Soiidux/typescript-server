@@ -4,6 +4,10 @@ import { type MigrationConfig } from "drizzle-orm/migrator";
 
 type APIConfig = {
 	fileserverHits: number;
+	port: number,
+	platform: string,
+	secret: string,
+	polkaKey: string,
 };
 
 type DBConfig = {
@@ -12,7 +16,7 @@ type DBConfig = {
 }
 
 const migrationConfig: MigrationConfig = {
-	migrationsFolder: "./db/migrations"
+	migrationsFolder: "./src/db/migrations"
 }
 
 type Config = {
@@ -22,10 +26,16 @@ type Config = {
 
 export const config: Config = {
 	api: {
-		fileserverHits: 0
+		fileserverHits: 0,
+		port: Number(process.env.PORT) || 8080,
+		platform: process.env.PLATFORM || "prod",
+		secret: process.env.JWT_SECRET || "secret",
+		polkaKey: process.env.POLKA_KEY!
 	},
 	db: {
 		dbURL: process.env.DB_URL!,
 		migrationConfig,
 	}
 };
+
+

@@ -42,7 +42,8 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
     "esModuleInterop": true,
-    "exclude": ["drizzle.config.ts", "node_modules", "dist"]
 
-  }
+  },
+  "exclude": ["drizzle.config.ts", "node_modules", "dist"]
+
 }
