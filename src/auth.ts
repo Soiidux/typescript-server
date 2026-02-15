@@ -15,12 +15,7 @@ export async function hashPassword(password: string): Promise<string> {
 
 export async function checkPasswordHash(password: string, hash: string): Promise<boolean> {
 	try {
-		if (await argon2.verify(hash, password)) {
-			return true;
-		}
-		else {
-			return false;
-		}
+		return await argon2.verify(hash, password);
 	} catch (err) {
 		throw new Error(`Error while verifying the password\n${err}`);
 	}
